@@ -4,7 +4,7 @@ layout: default
 [Back To Main Page](../index.md)
 
 
-I Configured a virtual Machine to run Home Assist OS, setup smart devices to the hub, and added AI plugins to automate tasks and allow for smart speaker integration.
+I Configured a virtual Machine to run Home Assist OS, setup smart devices to the hub, configured automations, and added AI plugins to create a localized smart home environment.
 (In Progress)
 
 

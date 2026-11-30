@@ -20,6 +20,10 @@ I created a DNS server using a Raspberry Pi Zero 2 W and Pi-Hole
 I created a service to pull critical CVEs from the National Vulnerability Database and create a summary for me using python and Google Gemini
 [More Details](./NVDUpdates/NVD.md)
 
+# Local Home Assistant
+I Configured a virtual Machine to run Home Assist OS, setup smart devices to the hub, configured automations, and added AI plugins to create a localized smart home environment. (In Progress)
+[More Details](./HomeAssist/HA.md)
+
 <!-- # NGFW Setup (Juniper SRX300)
 
  I configured a Next Generation Firewall for an Intrusion Decetion System and Web Filtering. [More Details(In Progress)](./FW/FW.md) -->

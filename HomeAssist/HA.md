@@ -42,7 +42,29 @@ Under settings, there is the market place that will allow you install additional
 For my bedroom light, I needed to add an integration for Tuya and configure it.
 Now I can add some automation to the devices.
 
+## Note On Music Players
+
+There is an integration for Music Assistant which allows for many different music playing services. (I used YT Music so I added that integration into my hub)
+
 # Adding Automations
+
+I added two automations.
+One for waking up in the morning wake and the other for a night time wind down:
+In the Overview tab, click the '+' icon and click 'create automation'.
+There are two base automations you can make but my two were made from scratch.
+
+This is the configuration for the automation to set an alarm for me to wake up at 9am daily.
+![WakeUp](WakeUp.png)
+
+I needed to add the MP3 file locally to the server so it would play. 
+
+
+# Voice Assistant
+
+The next step is setting up my home to be able to use device to take voice command around the home without sending data to third parties.
+Note: Google devices do not allow this integration so do not use those.
+
+
 
 # Adding AI Assistance to Home Assistant
 
